@@ -1,46 +1,12 @@
 {
   "baseline_accuracy": 0.6667,
-  "finetuned_accuracy": 0.619,
-  "improvement": -0.0476,
+  "finetuned_accuracy": 0.4762,
+  "improvement": -0.1905,
   "test_set_size": 21,
   "label_map": {
     "critique": 0,
     "opinion": 1,
     "discussion_prompt": 2
   },
-  "model": "distilbert-base-uncased",
-  "per_class_finetuned": {
-    "critique": {
-      "precision": 0.7,
-      "recall": 0.778,
-      "f1": 0.737
-    },
-    "opinion": {
-      "precision": 0.545,
-      "recall": 0.75,
-      "f1": 0.632
-    },
-    "discussion_prompt": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0
-    }
-  },
-  "per_class_baseline": {
-    "critique": {
-      "precision": 1.0,
-      "recall": 0.333,
-      "f1": 0.5
-    },
-    "opinion": {
-      "precision": 0.533,
-      "recall": 1.0,
-      "f1": 0.696
-    },
-    "discussion_prompt": {
-      "precision": 1.0,
-      "recall": 0.75,
-      "f1": 0.857
-    }
-  }
+  "model": "distilbert-base-uncased"
 }

@@ -13,3 +13,6 @@ venv/
 
 # OS
 .DS_Store
+
+# Model checkpoints (large binaries — not for git)
+takemeter-model/

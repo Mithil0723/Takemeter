@@ -82,7 +82,7 @@ A top-level post raises a question but spends several paragraphs asserting a pos
 
 By source: 99 posts, 35 comments. Comments gave me 24 of the 50 `opinion` examples, which is the reason I pulled them in.
 
-**On the 200-example requirement:** The spec suggests 200; I'm training on 134. This is a deliberate scope decision under time constraints, not an oversight. I'd rather train on 134 examples I've actually read and hand-corrected than pad the set with rushed annotations. The trade-off is a smaller test set (~20 examples on the 70/15/15 split, roughly 8/7/5 per class), so per-class F1 is coarse-grained — a single misclassified `discussion_prompt` moves its F1 by ~0.15. I read the evaluation numbers with that small-sample caveat in mind.
+**On the 200-example requirement:** The spec suggests 200; I'm training on 134. This is a deliberate scope decision under time constraints and not an oversight. I'd rather train on 134 examples I've actually read and hand-corrected than pad the set with rushed annotations. The trade-off is a smaller test set (~20 examples on the 70/15/15 split, roughly 8/7/5 per class), so per-class F1 is coarse-grained. A single misclassified `discussion_prompt` moves its F1 by ~0.15. I read the evaluation numbers with that small-sample caveat in mind.
 
 **Imbalance handling:** No label is over 70% (the spec's hard ceiling) and all three clear 20% (40.3% / 37.3% / 22.4%), so the set is usable as-is without resampling. `discussion_prompt` is the tightest against the 20% floor and the class I expect to be hardest to learn from so few examples.
 
